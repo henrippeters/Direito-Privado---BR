@@ -1,0 +1,799 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [
+    {
+      "repositorio": "Direito-Privado---BR",
+      "subarea": "Direito Privado",
+      "codigo": "6.01.03.00-0",
+      "especialidades": [
+        {
+          "nome": "Direito Civil",
+          "codigo": "6.01.03.01-9"
+        },
+        {
+          "nome": "Direito Comercial",
+          "codigo": "6.01.03.02-7"
+        },
+        {
+          "nome": "Direito do Trabalho",
+          "codigo": "6.01.03.03-5"
+        },
+        {
+          "nome": "Direito Internacional Privado",
+          "codigo": "6.01.03.04-3"
+        }
+      ]
+    }
+  ],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direito das Pessoas (Naturais e Jurídicas)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direitos da Personalidade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Direito dos Bens",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Fatos, Atos e Negócios Jurídicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Parte Geral",
+      "assunto": "Prescrição e Decadência",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Modalidades das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Transmissão das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Adimplemento e Extinção das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Obrigações",
+      "assunto": "Inadimplemento das Obrigações",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Teoria Geral dos Contratos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Típicos (Compra e Venda, Locação, Empreitada, etc.)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Atípicos e Coligados",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Bancários e Financeiros",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos de Seguro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito dos Contratos",
+      "assunto": "Contratos Eletrônicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Contratual",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Extracontratual (Aquiliana)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Objetiva e Subjetiva",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Médica e Hospitalar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil no Transporte",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil por Dano Moral, Material e Estético",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Ambiental",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Responsabilidade Civil",
+      "assunto": "Responsabilidade Civil Digital",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Posse",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Propriedade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Condomínio Edilício e Geral",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Multipropriedade Imobiliária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direitos Reais sobre Coisa Alheia (Superfície, Servidões, Usufruto, Uso, Habitação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direitos Reais de Garantia (Penhor, Hipoteca, Anticrese, Alienação Fiduciária)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Coisas (Direitos Reais)",
+      "assunto": "Direito de Vizinhança",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Casamento e Regime de Bens",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "União Estável e Concubinato",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Divórcio e Dissolução de União Estável",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Filiação, Adoção e Poder Familiar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Guarda e Convivência Familiar",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Alimentos (Pensão Alimentícia)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Tutela, Curatela e Tomada de Decisão Apoiada",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Direito das Famílias Contemporâneas (Multiparentalidade, Famílias Homoafetivas, Coparentalidade)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Alienação Parental",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito de Família",
+      "assunto": "Planejamento Matrimonial e Pactos Antenupciais",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Sucessão Legítima",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Sucessão Testamentária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Inventário e Partilha (Judicial e Extrajudicial)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Planejamento Sucessório e Holdings Familiares",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Civil",
+      "grupo": "Direito das Sucessões",
+      "assunto": "Deserdação e Indignidade",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Teoria Geral do Direito do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Relação de Trabalho e Relação de Emprego",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Contrato Individual de Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Terceirização e Trabalho Temporário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Intermitente e Teletrabalho (Home Office)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Jornada de Trabalho, Intervalos e Descansos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Remuneração, Salário e Equiparação Salarial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Alteração, Suspensão e Interrupção do Contrato de Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Extinção do Contrato de Trabalho e Verbas Rescisórias",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Estabilidade e Garantias Provisórias de Emprego",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Fundo de Garantia do Tempo de Serviço (FGTS)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Segurança e Medicina do Trabalho (Insalubridade, Periculosidade, Acidente de Trabalho)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho da Mulher, do Menor e do Aprendiz",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Rural e Trabalho Doméstico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Portuário e Marítimo",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Trabalho Desportivo e Artístico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Direito Coletivo do Trabalho (Sindicatos, Negociação Coletiva, Greve)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Direito Internacional do Trabalho (OIT)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito do Trabalho",
+      "grupo": null,
+      "assunto": "Compliance Trabalhista",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Organização da Justiça do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Competência da Justiça do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Atos, Termos e Prazos Processuais Trabalhistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Dissídios Individuais (Ritos Ordinário, Sumário e Sumaríssimo)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Provas no Processo do Trabalho",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Recursos Trabalhistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Execução Trabalhista",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Dissídios Coletivos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Processual do Trabalho",
+      "grupo": null,
+      "assunto": "Ações Especiais Trabalhistas (Inquérito para Apuração de Falta Grave, Ação de Consignação em Pagamento)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Teoria Geral da Empresa e do Empresário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Registro Público de Empresas Mercantis",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Estabelecimento Empresarial e Ponto Comercial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": null,
+      "assunto": "Nome Empresarial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Sociedades Não Personificadas (Em Comum, Em Conta de Participação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Sociedades Personificadas (Simples, Limitada, Anônima - S/A, Comandita, Nome Coletivo)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Governança Corporativa",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Acordo de Sócios e Acionistas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Operações Societárias (Fusões, Aquisições - M&A, Cisões, Incorporações)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Dissolução e Liquidação de Sociedades",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Societário",
+      "assunto": "Startups e Venture Capital",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Teoria Geral dos Títulos de Crédito",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Letra de Câmbio, Nota Promissória, Cheque e Duplicata",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Títulos de Crédito Eletrônicos e Atípicos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Títulos de Crédito",
+      "assunto": "Títulos do Agronegócio e Imobiliários",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Recuperação Judicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Recuperação Extrajudicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Falimentar e Recuperacional",
+      "assunto": "Falência",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Contratos de Seguro e Resseguro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Previdência Complementar Privada",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Securitário",
+      "assunto": "Capitalização",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Marítimo e da Navegação",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Portuário",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Direito Aeronáutico",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Marítimo, Aeronáutico e Portuário",
+      "assunto": "Comércio Exterior e Transporte Multimodal",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Negócios Jurídicos Imobiliários (Compra e Venda, Permuta, Doação)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Incorporação Imobiliária e Patrimônio de Afetação",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Loteamentos Urbanos e Rurais",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Locação de Imóveis Urbanos (Lei do Inquilinato)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Condomínios Horizontais, Verticais e Associações de Moradores",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Usucapião Judicial e Extrajudicial",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Due Diligence Imobiliária",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Imobiliário",
+      "assunto": "Fundos de Investimento Imobiliário (FII)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro Civil das Pessoas Naturais (RCPN)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro Civil das Pessoas Jurídicas (RCPJ)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Títulos e Documentos (RTD)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Imóveis (RI)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Tabelionato de Notas",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Tabelionato de Protesto de Títulos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Imobiliário e Notarial/Registral",
+      "grupo": "Direito Notarial e Registral",
+      "assunto": "Registro de Contratos Marítimos",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Conflito de Leis no Espaço",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Nacionalidade e Condição Jurídica do Estrangeiro",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Cooperação Jurídica Internacional (Cartas Rogatórias, Auxílio Direto)",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Homologação de Decisões Estrangeiras",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Contratos Internacionais e Lex Mercatoria",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Arbitragem Comercial Internacional",
+      "repositorio": "Direito-Privado---BR"
+    },
+    {
+      "capitulo": "Direito Internacional",
+      "grupo": "Direito Internacional Privado",
+      "assunto": "Direito Internacional de Família e Sucessões (Sequestro Internacional de Crianças)",
+      "repositorio": "Direito-Privado---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Código Civil · Lei 10.406/2002",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "sha256": "6ed7c19586b21355e998746a0620cea5c2f3e6a24036d7f3743b7d30330e5d90",
+      "original_no_zip": "6ed7c19586b21355e998746a0620cea5c2f3e6a24036d7f3743b7d30330e5d90.html",
+      "coleta": "2026-12-02T19:57:50.751540+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei das Sociedades por Ações · Lei 6.404/1976",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.html",
+      "sha256": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c",
+      "original_no_zip": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c.html",
+      "coleta": "2026-12-02T19:57:50.275021+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei 6.015/1973 · Registros públicos",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html",
+      "sha256": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791",
+      "original_no_zip": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791.html",
+      "coleta": "2026-12-02T19:57:52.846887+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Consolidação das Leis do Trabalho",
+      "fonte": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html",
+      "sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
+      "original_no_zip": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703.html",
+      "coleta": "2026-12-03T12:20:30.089159+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
