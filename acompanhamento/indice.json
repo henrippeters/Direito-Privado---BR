@@ -1,0 +1,54 @@
+{
+  "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html": {
+    "titulo": "Código Civil · Lei 10.406/2002",
+    "sha256": "6ed7c19586b21355e998746a0620cea5c2f3e6a24036d7f3743b7d30330e5d90",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.html": {
+    "titulo": "Lei das Sociedades por Ações · Lei 6.404/1976",
+    "sha256": "ee3f76848ce42def5e758ed77b994d2a5d05598c4e9dc8b43771c801aa4a854c",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html": {
+    "titulo": "Lei 6.015/1973 · Registros públicos",
+    "sha256": "a1e9c31547cbec54a7d410a881d7ef3718a269384b726a3ff17a576049d18791",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html": {
+    "titulo": "Consolidação das Leis do Trabalho",
+    "sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2005/lei-11101-9-fevereiro-2005-535663-normaatualizada-pl.html": {
+    "titulo": "Recuperação e falência",
+    "sha256": "6553f3fdc9dfbd1ef2751695c0cd964ec838f99572cbfe00f1ae368131922ff7",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/6553f3fdc9dfbd1ef2751695c0cd964ec838f99572cbfe00f1ae368131922ff7.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13874-20-setembro-2019-789149-normaatualizada-pl.html": {
+    "titulo": "Declaração de Direitos de Liberdade Econômica",
+    "sha256": "a231acb388e65b023db0536b60d134e146890f1f642413d1d4e8616317a3c6b0",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/a231acb388e65b023db0536b60d134e146890f1f642413d1d4e8616317a3c6b0.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html": {
+    "titulo": "Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte",
+    "sha256": "7d55536525fee478097973f81723bbb08632ddebfe0a5e3ac854f40f6bdd8b5a",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/7d55536525fee478097973f81723bbb08632ddebfe0a5e3ac854f40f6bdd8b5a.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  }
+}
