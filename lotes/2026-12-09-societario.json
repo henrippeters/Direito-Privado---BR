@@ -1,0 +1,32 @@
+[
+  {
+    "identificador": "8934",
+    "titulo": "Lei 8.934/1994 · Registro Público de Empresas Mercantis",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1994/lei-8934-18-novembro-1994-322478-normaatualizada-pl.html",
+    "edicao": "Texto atualizado disponibilizado pela Câmara",
+    "sha256": "141e36b673a6308598377d1dbc4f68b905d865a949e471c1b88a65bc2cd44cc2",
+    "consulta": "2026-12-09",
+    "arquivo": "acompanhamento/originais/141e36b673a6308598377d1dbc4f68b905d865a949e471c1b88a65bc2cd44cc2.html",
+    "vigencia_por_dispositivo": "a conferir"
+  },
+  {
+    "identificador": "9457",
+    "titulo": "Lei 9.457/1997 · Alterações da Lei das S.A. e da Lei 6.385/1976",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9457-5-maio-1997-374781-publicacaooriginal-1-pl.html",
+    "edicao": "Publicação original disponibilizada pela Câmara",
+    "sha256": "e89602a8a4063ce3950d2e82b80fc8ebcfe52615f1fc907bae8b810ff27abb47",
+    "consulta": "2026-12-09",
+    "arquivo": "acompanhamento/originais/e89602a8a4063ce3950d2e82b80fc8ebcfe52615f1fc907bae8b810ff27abb47.html",
+    "vigencia_por_dispositivo": "a conferir"
+  },
+  {
+    "identificador": "10303",
+    "titulo": "Lei 10.303/2001 · Alterações na legislação societária e de valores mobiliários",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2001/lei-10303-31-outubro-2001-414210-publicacaooriginal-1-pl.html",
+    "edicao": "Publicação original disponibilizada pela Câmara",
+    "sha256": "65cb5b5951e7e760311ed639aa96f84719756d77d11b3a9dee6d823d75922e82",
+    "consulta": "2026-12-09",
+    "arquivo": "acompanhamento/originais/65cb5b5951e7e760311ed639aa96f84719756d77d11b3a9dee6d823d75922e82.html",
+    "vigencia_por_dispositivo": "a conferir"
+  }
+]
