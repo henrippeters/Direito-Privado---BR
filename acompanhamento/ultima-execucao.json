@@ -1,6 +1,59 @@
 {
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "fontes_previstas": 13,
-  "conferidas": 13,
-  "pendencias": []
+  "conferidas": 0,
+  "pendencias": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6404-15-dezembro-1976-368447-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2005/lei-11101-9-fevereiro-2005-535663-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13874-20-setembro-2019-789149-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/leicom/2006/leicomplementar-123-14-dezembro-2006-548099-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1994/lei-8934-18-novembro-1994-322478-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9457-5-maio-1997-374781-publicacaooriginal-1-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2001/lei-10303-31-outubro-2001-414210-publicacaooriginal-1-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9514-20-novembro-1997-365383-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14711-30-outubro-2023-794873-publicacaooriginal-169906-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2022/lei-14382-27-junho-2022-792893-publicacaooriginal-165616-pl.html",
+      "erro": "<urlopen error timed out>"
+    }
+  ]
 }
