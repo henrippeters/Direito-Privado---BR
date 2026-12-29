@@ -24,10 +24,11 @@
   },
   "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html": {
     "titulo": "Consolidação das Leis do Trabalho",
-    "sha256": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
-    "arquivo": "consultar o manifesto do pacote inicial",
-    "data_observacao": "2026-12-03",
-    "situacao": "bytes coincidentes com o pacote inicial"
+    "sha256": "deb3a0f5d30fbae957b2769b1657095c0c76fe451be40232a1376632c98ef215",
+    "sha256_anterior": "bac9366bde35fa457231982db4ae0bec87561441699f504cd1a21891ff6f4703",
+    "arquivo": "acompanhamento/originais/deb3a0f5d30fbae957b2769b1657095c0c76fe451be40232a1376632c98ef215.html",
+    "data_observacao": "2026-12-29",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
   },
   "https://www2.camara.leg.br/legin/fed/lei/2005/lei-11101-9-fevereiro-2005-535663-normaatualizada-pl.html": {
     "titulo": "Recuperação e falência",
